@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reservation — Angkor Table</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsive.css">
+<style>
+  .res-layout { display:grid; grid-template-columns:1.2fr 0.8fr; gap:48px; align-items:start; }
+  .success-banner { background:var(--jade); color:var(--cream); padding:16px 20px; border-radius:var(--radius); margin-bottom:20px; display:none; }
+  .success-banner.show { display:block; }
+  @media (max-width:1023px){ .res-layout{ grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav-wrap">
+    <a href="../index.html" class="brand">
+      <svg viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg" style="color:var(--gold)"><path d="M10 40 L10 22 L15 10 L20 22 L20 40 Z" fill="currentColor"/><path d="M40 40 L40 15 L50 0 L60 15 L60 40 Z" fill="currentColor"/><path d="M80 40 L80 22 L85 10 L90 22 L90 40 Z" fill="currentColor"/></svg>
+      <span>Angkor Table<span class="small">Khmer Kitchen &amp; Table</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="reservation.html">Reservation</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="cart.html" class="cart-link" aria-label="View cart">🛒<span class="cart-badge">0</span></a>
+    </div>
+  </nav>
+</header>
+
+<div class="page-banner">
+  <div class="container">
+    <p class="eyebrow" style="color:var(--gold-soft)">Book a Table</p>
+    <h1>Reservation &amp; Contact</h1>
+  </div>
+</div>
+
+<main class="section">
+  <div class="container res-layout">
+    <div>
+      <div class="success-banner" id="success-banner">✅ Thank you! Your reservation request has been received — we'll confirm shortly.</div>
+
+      <h3>Reserve a table</h3>
+      <form id="reservation-form" novalidate>
+        <div class="form-row">
+          <div class="field" id="field-name">
+            <label for="res-name">Full name</label>
+            <input type="text" id="res-name" placeholder="Your name">
+            <p class="field-error">Please enter your name.</p>
+          </div>
+          <div class="field" id="field-phone">
+            <label for="res-phone">Phone number</label>
+            <input type="tel" id="res-phone" placeholder="e.g. 012 345 678">
+            <p class="field-error">Please enter a valid phone number.</p>
+          </div>
+        </div>
+
+        <div class="field" id="field-email">
+          <label for="res-email">Email</label>
+          <input type="email" id="res-email" placeholder="you@example.com">
+          <p class="field-error">Please enter a valid email address.</p>
+        </div>
+
+        <div class="form-row">
+          <div class="field" id="field-date">
+            <label for="res-date">Date</label>
+            <input type="date" id="res-date">
+            <p class="field-error">Please choose a valid, upcoming date.</p>
+          </div>
+          <div class="field" id="field-time">
+            <label for="res-time">Time</label>
+            <input type="time" id="res-time">
+            <p class="field-error">Please choose a time.</p>
+          </div>
+        </div>
+
+        <div class="field" id="field-guests">
+          <label for="res-guests">Number of guests</label>
+          <input type="number" id="res-guests" min="1" max="20" value="2">
+          <p class="field-error">Please enter between 1 and 20 guests.</p>
+        </div>
+
+        <div class="field">
+          <label for="res-request">Special request (optional)</label>
+          <textarea id="res-request" placeholder="Window seat, birthday cake, high chair…"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Confirm Reservation</button>
+      </form>
+
+      <h3 style="margin-top:48px;">General contact</h3>
+      <form id="contact-form" novalidate>
+        <div class="field" id="field-c-name">
+          <label for="c-name">Your name</label>
+          <input type="text" id="c-name" placeholder="Your name">
+          <p class="field-error">Please enter your name.</p>
+        </div>
+        <div class="field" id="field-c-message">
+          <label for="c-message">Message</label>
+          <textarea id="c-message" placeholder="How can we help?"></textarea>
+          <p class="field-error">Please enter a message.</p>
+        </div>
+        <button type="submit" class="btn btn-outline-dark btn-block">Send Message</button>
+      </form>
+    </div>
+
+    <div>
+      <div class="cart-summary" style="background:var(--cream); border-radius:var(--radius); padding:28px;">
+        <h3>Contact Details</h3>
+        <p style="color:var(--stone-soft);">📍 Street 240, Phnom Penh, Cambodia</p>
+        <p style="color:var(--stone-soft);">📞 +855 12 345 678</p>
+        <p style="color:var(--stone-soft);">✉️ hello@angkortable.kh</p>
+        <p style="color:var(--stone-soft);">🕙 10:00 AM – 10:00 PM daily &nbsp; <span data-open-status class="tag">Checking…</span></p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Angkor Table. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/reservation.js"></script>
+</body>
+</html>

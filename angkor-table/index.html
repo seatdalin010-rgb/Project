@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Angkor Table — Khmer Restaurant</title>
+<meta name="description" content="Angkor Table serves traditional Khmer cuisine in the heart of Phnom Penh — order online for delivery or pickup.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav-wrap">
+    <a href="index.html" class="brand">
+      <svg viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg" style="color:var(--gold)"><path d="M10 40 L10 22 L15 10 L20 22 L20 40 Z" fill="currentColor"/><path d="M40 40 L40 15 L50 0 L60 15 L60 40 Z" fill="currentColor"/><path d="M80 40 L80 22 L85 10 L90 22 L90 40 Z" fill="currentColor"/></svg>
+      <span>Angkor Table<span class="small">Khmer Kitchen &amp; Table</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="pages/menu.html">Menu</a></li>
+      <li><a href="pages/about.html">About</a></li>
+      <li><a href="pages/reservation.html">Reservation</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="pages/cart.html" class="cart-link" aria-label="View cart">🛒<span class="cart-badge">0</span></a>
+    </div>
+  </nav>
+</header>
+<main>
+
+  <!-- Hero -->
+  <section class="section">
+    <div class="container hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Est. Phnom Penh</p>
+        <h1>Khmer flavor, carried from our grandmothers' kitchens to your table.</h1>
+        <p class="lede">Angkor Table cooks slow-simmered curries, charcoal-grilled skewers and river-fresh fish the way Cambodian families have for generations — ready for delivery or pickup tonight.</p>
+        <div class="hero-actions">
+          <a href="pages/menu.html" class="btn btn-primary">View Menu</a>
+          <a href="pages/menu.html" class="btn btn-outline-dark">Order Now</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="ring"></div>
+        <img src="../Photo/image copy 2.png" alt="Fresh grilled fish dish" class="hero-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="section section-cream">
+    <div class="container">
+      <p class="eyebrow text-center">Explore the menu</p>
+      <h2 class="text-center">Seven ways to eat like a local</h2>
+      <div class="temple-divider">
+        <svg viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg" style="color:var(--gold)"><path d="M10 40 L10 22 L15 10 L20 22 L20 40 Z" fill="currentColor"/><path d="M40 40 L40 15 L50 0 L60 15 L60 40 Z" fill="currentColor"/><path d="M80 40 L80 22 L85 10 L90 22 L90 40 Z" fill="currentColor"/></svg>
+      </div>
+      <div id="category-cards" class="card-grid" style="grid-template-columns:repeat(4,1fr);"></div>
+    </div>
+  </section>
+
+  <!-- Popular dishes -->
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow text-center">Chef recommendations</p>
+      <h2 class="text-center">Our most-ordered dishes</h2>
+      <div id="popular-cards" class="card-grid mt-lg"></div>
+      <div class="text-center mt-lg">
+        <a href="pages/menu.html" class="btn btn-gold">See Full Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promotion -->
+  <section class="section section-dark">
+    <div class="container grid-2">
+      <div>
+        <p class="eyebrow" style="color:var(--gold-soft)">Limited-time offer</p>
+        <h2>Free sugarcane juice with any order over $15</h2>
+        <p style="color:rgba(244,235,216,0.75); max-width:48ch;">Automatically applied at checkout while supplies last. A cold, cane-fresh way to cool down between bites of amok and lok lak.</p>
+        <a href="pages/menu.html" class="btn btn-gold mt-lg" style="display:inline-flex;">Claim the Offer</a>
+      </div>
+      <div class="hero-visual" style="aspect-ratio:4/3;">
+        <div class="ring"></div>
+        <img src="../Photo/image copy.png" alt="Sugarcane juice" class="hero-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro / story -->
+<section class="section section-cream">
+  <div class="container grid-2">
+    <div class="hero-visual" style="aspect-ratio:4/3;">
+      <div class="ring"></div>
+      <img src="../Photo/image.png" alt="Traditional wood-fire cooking" class="hero-img">
+    </div>
+    <div>
+      <p class="eyebrow">Our story</p>
+      <h2>A family kitchen, grown from one wood-fired stove</h2>
+      <p style="color:var(--stone-soft); max-width:48ch;">Angkor Table began as a single stall by the Tonlé Sap, cooking recipes passed down four generations. Today we still hand-pound our kroeung paste every morning and source river fish daily.</p>
+      <ul style="color:var(--stone-soft); padding-left:18px;">
+        <li>Hand-pounded kroeung paste, made fresh daily</li>
+        <li>Locally sourced fish, herbs and produce</li>
+        <li>Recipes unchanged for four generations</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+  <!-- Testimonials -->
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow text-center">What guests say</p>
+      <h2 class="text-center">Loved by locals and travelers alike</h2>
+      <div class="card-grid mt-lg" style="grid-template-columns:repeat(3,1fr);">
+        <div class="food-card" style="padding:24px;">
+          <div class="body" style="padding:0;">
+            <p style="color:var(--stone-soft); font-style:italic;">"The fish amok tastes exactly like my grandmother's — I order it every week."</p>
+            <p class="cat">— Sreymom, Phnom Penh</p>
+          </div>
+        </div>
+        <div class="food-card" style="padding:24px;">
+          <div class="body" style="padding:0;">
+            <p style="color:var(--stone-soft); font-style:italic;">"Best lok lak in the city, and delivery arrived faster than expected."</p>
+            <p class="cat">— David, Traveler</p>
+          </div>
+        </div>
+        <div class="food-card" style="padding:24px;">
+          <div class="body" style="padding:0;">
+            <p style="color:var(--stone-soft); font-style:italic;">"Booked a table for our anniversary — the staff made it genuinely special."</p>
+            <p class="cat">— Ratana &amp; Sok</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Opening info -->
+  <section class="section section-cream">
+    <div class="container text-center">
+      <h2>Visit us today</h2>
+      <p style="color:var(--stone-soft);">Open daily, 10:00 AM – 10:00 PM &nbsp;•&nbsp; <span data-open-status class="tag">Checking…</span></p>
+      <p style="color:var(--stone-soft);">Street 240, Phnom Penh, Cambodia</p>
+      <a href="pages/reservation.html" class="btn btn-primary mt-lg" style="display:inline-flex;">Reserve a Table</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Angkor Table</h4>
+        <p style="color:rgba(244,235,216,0.65); font-size:0.85rem;">Traditional Khmer cuisine, cooked daily in Phnom Penh.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="pages/menu.html">Menu</a></li>
+          <li><a href="pages/about.html">About Us</a></li>
+          <li><a href="pages/reservation.html">Reservation</a></li>
+          <li><a href="pages/cart.html">Cart</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Street 240, Phnom Penh</li>
+          <li>+855 12 345 678</li>
+          <li>hello@angkortable.kh</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <ul>
+          <li>Mon – Sun: 10:00 – 22:00</li>
+          <li>Delivery until 21:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Angkor Table. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script>
+  // Category section — rendered from CATEGORIES + one representative dish per category
+  // Category section — rendered from CATEGORIES + one representative dish per category
+const catIcons = { 
+  Traditional: "https://images.pexels.com/photos/37095597/pexels-photo-37095597.jpeg", 
+  Noodles: "https://images.pexels.com/photos/38104704/pexels-photo-38104704.jpeg", 
+  Soup: "https://th.bing.com/th/id/OIG1.KFly.GKG6FVH_anRPx2_?w=1248&h=832&qlt=70&p=0&r=0&o=4&pid=ImgGn", 
+  Grilled: "https://images.pexels.com/photos/37080267/pexels-photo-37080267.jpeg", 
+  Rice: "https://th.bing.com/th/id/OIG3.tNO739VfkuBFIqZZde33?w=1248&h=832&qlt=70&p=0&r=0&o=4&pid=ImgGn", 
+  Dessert: "https://th.bing.com/th/id/OIG1.e1N6Wvgdj.8hxm9y.HHE?w=1248&h=832&qlt=70&p=0&r=0&o=4&pid=ImgGn", 
+  Drinks: "https://th.bing.com/th/id/OIG3.s6yQaSCRTr28crOVH7NI?w=1248&h=832&qlt=70&p=0&r=0&o=4&pid=ImgGn" 
+};
+const catWrap = document.getElementById("category-cards");
+CATEGORIES.forEach(cat => {
+  const count = MENU_DATA.filter(f => f.category === cat).length;
+  const icon = catIcons[cat];
+  const thumbContent = icon
+    ? `<img src="${icon}" alt="${cat}" class="thumb-img">`
+    : "🍽";
+  catWrap.innerHTML += `
+    <a href="pages/menu.html?category=${encodeURIComponent(cat)}" class="food-card">
+      <div class="thumb">${thumbContent}</div>
+      <div class="body">
+        <h4>${cat}</h4>
+        <p class="desc">${count} dishes</p>
+      </div>
+    </a>`;
+});
+
+  // Popular dishes — rendered from data array
+  const popWrap = document.getElementById("popular-cards");
+  MENU_DATA.filter(f => f.popular).slice(0, 4).forEach(f => {
+    popWrap.innerHTML += `
+      <a href="pages/food-detail.html?id=${f.id}" class="food-card">
+        <div class="thumb">
+          <span class="badge-pop">Popular</span>
+          ${f.image}
+        </div>
+        <div class="body">
+          <p class="cat">${f.category}</p>
+          <h4>${f.name}</h4>
+          <p class="desc">${f.description}</p>
+          <div class="meta-row">
+            <span class="rating">⭐ ${f.rating}</span>
+            <span class="price">${formatPrice(f.price)}</span>
+          </div>
+        </div>
+      </a>`;
+  });
+</script>
+</body>
+</html>

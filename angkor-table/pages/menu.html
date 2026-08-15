@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu — Angkor Table</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav-wrap">
+    <a href="../index.html" class="brand">
+      <svg viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg" style="color:var(--gold)"><path d="M10 40 L10 22 L15 10 L20 22 L20 40 Z" fill="currentColor"/><path d="M40 40 L40 15 L50 0 L60 15 L60 40 Z" fill="currentColor"/><path d="M80 40 L80 22 L85 10 L90 22 L90 40 Z" fill="currentColor"/></svg>
+      <span>Angkor Table<span class="small">Khmer Kitchen &amp; Table</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="reservation.html">Reservation</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="cart.html" class="cart-link" aria-label="View cart">🛒<span class="cart-badge">0</span></a>
+    </div>
+  </nav>
+</header>
+
+<div class="page-banner">
+  <div class="container">
+    <p class="eyebrow" style="color:var(--gold-soft)">Full Menu</p>
+    <h1>Every dish, made to order</h1>
+    <p>Search by name or ingredient, filter by category, and sort the way you like.</p>
+  </div>
+</div>
+
+<main class="section">
+  <div class="container">
+
+    <!-- Search -->
+    <div class="field" style="max-width:420px; margin-bottom:20px;">
+      <label for="search-input">Search dishes</label>
+      <input type="text" id="search-input" placeholder="Try “fish”, “curry”, or “lemongrass”…">
+    </div>
+
+    <!-- Category chips -->
+    <div class="chip-row" id="category-chips" style="margin-bottom:20px;"></div>
+
+    <!-- Filters + sort -->
+    <div class="form-row" style="grid-template-columns:1fr 1fr 1fr 1fr; align-items:end; gap:14px; margin-bottom:8px;">
+      <div class="field" style="margin-bottom:0;">
+        <label for="filter-veg">Diet</label>
+        <select id="filter-veg">
+          <option value="all">All dishes</option>
+          <option value="veg">Vegetarian only</option>
+        </select>
+      </div>
+      <div class="field" style="margin-bottom:0;">
+        <label for="filter-price">Max price</label>
+        <select id="filter-price">
+          <option value="0">Any price</option>
+          <option value="5">Under $5</option>
+          <option value="8">Under $8</option>
+          <option value="12">Under $12</option>
+        </select>
+      </div>
+      <div class="field" style="margin-bottom:0;">
+        <label for="filter-rating">Min rating</label>
+        <select id="filter-rating">
+          <option value="0">Any rating</option>
+          <option value="4.5">4.5 ★ and up</option>
+          <option value="4.7">4.7 ★ and up</option>
+        </select>
+      </div>
+      <div class="field" style="margin-bottom:0;">
+        <label for="sort-by">Sort by</label>
+        <select id="sort-by">
+          <option value="default">Featured</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+          <option value="popular">Popularity</option>
+          <option value="rating">Rating</option>
+        </select>
+      </div>
+    </div>
+    <label style="display:flex; align-items:center; gap:8px; font-size:0.85rem; color:var(--stone-soft); margin-bottom:28px;">
+      <input type="checkbox" id="filter-available"> Show available dishes only
+    </label>
+
+    <p id="result-count" style="color:var(--stone-soft); font-size:0.85rem; margin-bottom:16px;"></p>
+
+    <div id="menu-grid" class="card-grid"></div>
+
+    <div id="empty-state" class="empty-state" style="display:none;">
+      <div class="icon">🍽️</div>
+      <h3>No dishes match your search</h3>
+      <p>Try clearing a filter or searching a different keyword.</p>
+      <button class="btn btn-outline-dark mt-lg" id="clear-filters-btn">Clear all filters</button>
+    </div>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Angkor Table. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/menu.js"></script>
+</body>
+</html>

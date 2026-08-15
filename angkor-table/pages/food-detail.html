@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Detail — Angkor Table</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsive.css">
+<style>
+  .detail-layout { display:grid; grid-template-columns: 0.9fr 1.1fr; gap:48px; align-items:start; }
+  .qty-control { display:flex; align-items:center; gap:0; border:1px solid var(--stone-soft); border-radius:var(--radius); width:fit-content; }
+  .qty-control button { width:40px; height:40px; border:none; background:transparent; font-size:1.1rem; cursor:pointer; color:var(--stone-dark); }
+  .qty-control span { min-width:36px; text-align:center; font-weight:600; }
+  .option-row { display:flex; flex-wrap:wrap; gap:10px; }
+  .option-pill { border:1px solid var(--stone-soft); border-radius:999px; padding:9px 16px; font-size:0.85rem; cursor:pointer; background:transparent; color:var(--stone); }
+  .option-pill.active { background:var(--lacquer); border-color:var(--lacquer); color:var(--cream); }
+  .topping-row { display:flex; align-items:center; justify-content:space-between; padding:10px 0; border-bottom:1px solid rgba(59,46,39,0.08); }
+  .topping-row label { display:flex; align-items:center; gap:10px; font-size:0.9rem; color:var(--stone); }
+  .sticky-summary { position:sticky; bottom:0; background:var(--cream-soft); border-top:1px solid rgba(59,46,39,0.1); padding:18px 0; margin-top:20px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav-wrap">
+    <a href="../index.html" class="brand">
+      <svg viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg" style="color:var(--gold)"><path d="M10 40 L10 22 L15 10 L20 22 L20 40 Z" fill="currentColor"/><path d="M40 40 L40 15 L50 0 L60 15 L60 40 Z" fill="currentColor"/><path d="M80 40 L80 22 L85 10 L90 22 L90 40 Z" fill="currentColor"/></svg>
+      <span>Angkor Table<span class="small">Khmer Kitchen &amp; Table</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="reservation.html">Reservation</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="cart.html" class="cart-link" aria-label="View cart">🛒<span class="cart-badge">0</span></a>
+    </div>
+  </nav>
+</header>
+
+<main class="section">
+  <div class="container">
+    <p style="margin-bottom:20px;"><a href="menu.html" style="color:var(--lacquer); font-size:0.85rem;">← Back to menu</a></p>
+
+    <div id="detail-root" class="detail-layout">
+      <!-- Filled by detail.js -->
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Angkor Table. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/detail.js"></script>
+</body>
+</html>
